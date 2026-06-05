@@ -84,36 +84,17 @@ docker run -d -p 4000:4000 \
 | **注册门槛** | 微信/邮箱直接注册 | 邮箱 / Google | 手机号 + 实名 |
 | **开源** | ✅ 核心网关开源 | ❌ 闭源 | ❌ 闭源 |
 
-### 💰 Pricing（定价卡片）
+### 💰 订阅方案 / Pricing
 
-```
-┌────────────────────────────────────────────────────┐
-│  🎁 免费套餐                                        │
-│  月赠送 5 万 Token                                  │
-│  包含 copr-auto 路由 + 基础 Prompt 压缩             │
-│  适合个人尝鲜                                       │
-├────────────────────────────────────────────────────┤
-│  💎 专业版 ¥29/月                                   │
-│  月含 500 万 Token                                  │
-│  copr-auto 路由 + 完整效率引擎                      │
-│  5 个 API Key + 用量 Dashboard                      │
-│  适合重度个人开发者                                 │
-├────────────────────────────────────────────────────┤
-│  🏢 团队版 ¥99/月                                   │
-│  月含 2000 万 Token                                 │
-│  全部功能 + 模型偏好策略                            │
-│  20 个 API Key + 团队预算控制                       │
-│  适合 5-10 人团队                                   │
-├────────────────────────────────────────────────────┤
-│  🏭 企业版 按需报价                                  │
-│  无限制 Token                                       │
-│  企业 SSO + 审计日志                                │
-│  私有化部署可选                                     │
-│  适合 20 人以上团队                                 │
-└────────────────────────────────────────────────────┘
-```
+| 方案 | 月费 | Plan Credits | 可用模型 |
+|------|------|-------------|---------|
+| **Starter** | $10/月 | $12 | deepseek-v4-flash |
+| **Pro** | $20/月 | $20 (+20% = $24) | deepseek-v4-pro/flash, kimi-k2.5/k2.6, qwen-plus |
+| **Pro+** | $60/月 | $60 (+20% = $72) | 全部模型 + copr-auto |
+| **Ultra** | $100/月 | $100 (+30% = $130) | 全部模型 + 优先路由 |
+| **Team** | $40/席位·月 | $40/席 (+20% = $48) | 全部模型 + 团队管理 |
 
-> 所有模型调用按官方价格计费，COPR 零加价（内部员工零加价）。你付的每一分钱都是给模型厂商的，我们靠套餐服务费赚钱。
+> Plan Credits 为每月可用调用额度。多充多用，单充按价目扣费。
 
 ### 🗺️ Roadmap
 
@@ -205,28 +186,17 @@ docker run -d -p 4000:4000 \
 | **China-friendly latency** | ✅ CN servers | ⚠️ Overseas | ✅ CN |
 | **Open source** | ✅ Core gateway | ❌ | ❌ |
 
-### 💰 Pricing
+### 💰 Plans / Pricing
 
-```
-┌────────────────────────────────────────────────────┐
-│  🎁 Free Tier                                       │
-│  50K tokens/month                                   │
-│  copr-auto routing + basic compression              │
-├────────────────────────────────────────────────────┤
-│  💎 Pro ¥29/month (~$4)                             │
-│  5M tokens/month                                    │
-│  Full efficiency engine, 5 API keys, dashboard      │
-├────────────────────────────────────────────────────┤
-│  🏢 Team ¥99/month (~$14)                           │
-│  20M tokens/month                                   │
-│  Model policies, 20 API keys, team budget control   │
-├────────────────────────────────────────────────────┤
-│  🏭 Enterprise — custom quote                        │
-│  Unlimited tokens, SSO, audit, on-prem available    │
-└────────────────────────────────────────────────────┘
-```
+| Plan | Monthly | Plan Credits | Models |
+|------|---------|-------------|--------|
+| **Starter** | $10/mo | $12 | deepseek-v4-flash |
+| **Pro** | $20/mo | $20 (+20% = $24) | deepseek-v4-pro/flash, kimi-k2.5/k2.6, qwen-plus |
+| **Pro+** | $60/mo | $60 (+20% = $72) | All models + copr-auto |
+| **Ultra** | $100/mo | $100 (+30% = $130) | All models + priority routing |
+| **Team** | $40/seat·mo | $40/seat (+20% = $48) | All models + team management |
 
-> COPR adds zero markup on model API costs. You pay exactly what the LLM providers charge. We make money from subscription fees — not from hiding costs.
+> Plan Credits are your monthly call budget. Pay-as-you-go top-ups also available.
 
 ### 🗺️ Roadmap
 
